@@ -3,7 +3,6 @@
 Statický web projektu [Dropcord](https://github.com/Dropcord-net/Dropcord), hostovaný na GitHub Pages.
 
 - **Web:** https://www.dropcord.net (adresa `dropcord.net` na něj přesměruje)
-- **Dřívější adresa:** `dropcord.localinference.eu`, vede na stejné stránky tady
 
 ## Úpravy
 
