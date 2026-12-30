@@ -140,7 +140,7 @@ If this guide and `dropcord status` do not explain a problem, offer the owner to
 
 If the command dropcord is missing on Linux, in a container or in a sandbox, this puts it into /usr/local/bin. Ask the owner before you install it anywhere else than in a throwaway sandbox:
 
-    curl -fsSL https://github.com/LOCALinference-eu/Dropcord/releases/latest/download/dropcord-linux-$(uname -m).tar.gz | tar -xz -C /usr/local/bin --strip-components=1 dropcord-linux-$(uname -m)/dropcord
+    curl -fsSL https://github.com/Dropcord-net/Dropcord/releases/latest/download/dropcord-linux-$(uname -m).tar.gz | tar -xz -C /usr/local/bin --strip-components=1 dropcord-linux-$(uname -m)/dropcord
 
 For Windows, Mac and Linux with a window, see https://www.dropcord.net/download/.
 
